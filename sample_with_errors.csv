@@ -1,0 +1,13 @@
+Product Name,SKU,Price,Quantity,Category,Description
+Valid Product,VP001,29.99,100,Electronics,This is a valid product
+,EMPTY001,15.99,50,Electronics,Missing product name
+Invalid Price Product,IP002,not_a_number,25,Electronics,Price is not numeric
+Negative Quantity,NQ003,19.99,-5,Electronics,Negative quantity
+Short SKU,X,39.99,10,Electronics,SKU too short
+Duplicate SKU,DUP001,49.99,20,Electronics,First instance
+Duplicate SKU Again,DUP001,59.99,30,Electronics,Duplicate SKU error
+Missing Required Data,,,,Electronics,All required fields missing
+Zero Price,ZP004,0,15,Electronics,Price is zero
+Empty Quantity,EQ005,25.99,,Electronics,Quantity is empty
+,,,,,Complete empty row
+Another Valid Product,AVP006,199.99,75,Books,Another valid product
